@@ -35,3 +35,39 @@ myenv/
 
 # Streamlit cache
 .streamlit/
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+myenv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data files (optional large files)
+data/raw/
+data/processed/
+
+# Model files
+models/
+*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
+
+# Streamlit cache
+.streamlit/
